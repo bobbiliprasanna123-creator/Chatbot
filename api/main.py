@@ -24,4 +24,5 @@ def chat():
     # Return model response
     return jsonify({"reply": response.text})
 
-app.run(port=8080)
+#app.run(port=8080)
+app = Flask(__name__)
